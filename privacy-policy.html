@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — PromptLens AI</title>
+  <style>
+    :root { --bg:#0a0d14; --card:#121723; --border:#263047; --text:#f1f5f9; --muted:#cbd5e1; --soft:#94a3b8; --accent:#22d3ee; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.68; }
+    main { max-width:820px; margin:0 auto; padding:42px 20px 64px; }
+    a { color:var(--accent); }
+    h1 { font-size:2rem; margin:0 0 6px; }
+    h2 { margin-top:28px; font-size:1.25rem; color:#ffffff; border-bottom:1px solid var(--border); padding-bottom:6px; }
+    p, li { color:var(--muted); }
+    .meta { color:var(--soft); font-size:.92rem; margin-bottom:24px; }
+    .box { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 20px; margin:18px 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="index.html">← Back to PromptLens AI Legal</a></p>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: December 30, 2026 &nbsp;|&nbsp; App: PromptLens AI &nbsp;|&nbsp; Developer: JAAKA Labs</p>
+
+    <div class="box">
+      <strong>Summary:</strong> Videos you submit are processed temporarily to generate AI prompts and spoken scripts and are <strong>deleted immediately after analysis</strong>. Your extracted prompt/script history is stored locally on your device.
+    </div>
+
+    <h2>1. Information We Process</h2>
+    <ul>
+      <li><strong>Video URLs &amp; Uploaded Clips:</strong> When you submit a public video URL or upload a clip from your device gallery, it is securely transmitted to our backend server and processed via the Google Gemini API solely to generate your requested prompt and script. Uploaded video files are removed from our server and the Gemini Files API immediately after processing completes (and Gemini API interactions are configured with <code>store=False</code>).</li>
+      <li><strong>Anonymous Device Identifier:</strong> To enforce daily free extraction limits and prevent abuse, the app generates a random anonymous ID (<code>X-Device-Id</code>) stored on your device and synced with our credit counter database (Google Cloud Firestore / server storage).</li>
+      <li><strong>Local History &amp; Preferences:</strong> Saved prompts, scripts, theme mode, and notification preferences are stored locally on your device using Android SharedPreferences.</li>
+      <li><strong>Optional Account Info (when Google Sign-In is enabled):</strong> If you choose to sign in to sync subscriptions or credits across devices, we process your email address and Firebase Authentication UID.</li>
+      <li><strong>Advertising &amp; Consent Data:</strong> Free-tier screens display ads served by Google AdMob. AdMob may collect device identifiers (such as the Android Advertising ID), IP address, and ad interaction metrics in accordance with Google's privacy policy. Where required (e.g., EEA/UK), Google's User Messaging Platform (UMP) requests your consent before loading personalized ads.</li>
+      <li><strong>Purchases (when Billing is enabled):</strong> Optional subscriptions and credit packs are processed by Google Play Billing and managed via RevenueCat. We do not receive or store your credit card or payment details.</li>
+    </ul>
+
+    <h2>2. How We Use Information</h2>
+    <ul>
+      <li>To analyze submitted videos and return structured AI video prompts and transcripts.</li>
+      <li>To manage daily free credits, rewarded-ad credits, cooldowns, and paid entitlements.</li>
+      <li>To keep the service reliable, prevent spam/fraud, and display ads on the free tier.</li>
+    </ul>
+
+    <h2>3. Third-Party Services</h2>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> (Gemini API, Cloud Run, Firestore, Firebase Auth / App Check, Google Play Billing, AdMob)</li>
+      <li><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat Privacy Policy</a> (subscription &amp; entitlement verification, when enabled)</li>
+    </ul>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <ul>
+      <li><strong>Uploaded Videos:</strong> Deleted immediately after the analysis request finishes (or fails).</li>
+      <li><strong>Local History:</strong> Delete individual items or clear all history anytime inside the app's <strong>History</strong> tab, or by uninstalling the app.</li>
+      <li><strong>Server Credit / Account Records:</strong> To request deletion of your anonymous device record or optional account data, email <a href="mailto:support.jaakalabs@gmail.com">support.jaakalabs@gmail.com</a>. Requests are processed within 7 business days.</li>
+    </ul>
+
+    <h2>5. Children's Privacy</h2>
+    <p>PromptLens AI is not directed to children under 13 (or the minimum digital consent age in your country). We do not knowingly collect personal information from children.</p>
+
+    <h2>6. Security</h2>
+    <p>Production traffic between the mobile app and our backend uses encrypted HTTPS/TLS connections. Our Gemini API key is kept strictly on the backend server and never shipped inside the mobile app.</p>
+
+    <h2>7. Changes &amp; Contact</h2>
+    <p>We may update this Privacy Policy as features evolve. Updated versions will be posted at this URL with a revised effective date.</p>
+    <p>Questions? Contact <strong>JAAKA Labs</strong> at <a href="mailto:support.jaakalabs@gmail.com">support.jaakalabs@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
